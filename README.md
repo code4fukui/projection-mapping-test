@@ -1,27 +1,29 @@
 # projection-mapping-test
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-This project demonstrates the use of WebGL and Three.js for creating a projection mapping effect.
+A Web/Code project by [Code for FUKUI](https://github.com/code4fukui).
 
-## Demo
-You can view the demo on the GitHub pages for this repository: [https://code4fukui.github.io/projection-mapping-test/](https://code4fukui.github.io/projection-mapping-test/)
+**Live demo**: https://code4fukui.github.io/projection-mapping-test/
 
 ## Features
-- Renders a scene with 3D objects
-- Creates a render target texture and applies it to a plane in the main scene
-- Animates the objects in both the main scene and the render target scene
-- Allows camera movement using arrow keys
-- Supports full-screen mode when clicking on the canvas
 
-## Requirements
-This project uses modern web technologies and requires a web browser that supports WebGL and ES6 modules.
+- 3d visualization
 
-## Usage
-1. Clone the repository:
-   ```
-   git clone https://github.com/code4fukui/projection-mapping-test.git
-   ```
-2. Open the `index.html` file in a web browser.
+## Technology Stack
+
+**Browser modules (ES imports):**
+
+- [`egxr.js`](https://code4fukui.github.io/egxr.js/egxr.js)
+
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/projection-mapping-test/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
